@@ -21,6 +21,7 @@ Generate keys locally using the command:
    ssh-keygen -t rsa -b 4096 -C "<email>"
 
 Commands:
-  git push origin master 
+  git push origin master:
+ 
       - origin => location of git repository
       - master => branch of the repo
