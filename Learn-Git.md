@@ -22,5 +22,5 @@ Generate keys locally using the command:
 
 Commands:
   git push origin master 
-      * origin => location of git repository
-      * master => branch of the repo
+      - origin => location of git repository
+      - master => branch of the repo
