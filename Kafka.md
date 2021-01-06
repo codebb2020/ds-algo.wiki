@@ -31,4 +31,18 @@ kafka-topics --zookeeper 127.0.0.1:2181 --topic <topic_name> --create --partitio
 
 kafka-topics --zookeeper 127.0.0.1:2181 --topic <topic_name> --describe
 
+kafka-topics --zookeeper 127.0.0.1:2181 --topic <topic_name> --delete
+
+**Producer from CLI**
+
+kafka-console-producer --broker-list 127.0.0.1:9092 --topic <topic_name>
+
+** Consumer from CLI **
+
+kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic <topic_name>  ----You will only read messages for the time this consumer started
+
+To read all messages from the beginning,
+kafka-console-consumer --bootstrap-server 127.0.0.1:9092 --topic <topic_name> --from-beginning
+
+
 
