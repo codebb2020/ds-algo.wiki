@@ -11,6 +11,15 @@ dataDir=C:/bb/programming/kafka/data/zookeeper
 ==the port at which the clients will connect
 clientPort=2181
 
-To start zookeeper, zookeeper-server-start.bat config\zookeeper.properties
+To start zookeeper, go to kafka directory and run: zookeeper-server-start.bat config/zookeeper.properties
+
+To verify that it has started fine, check for this log:
+[2021-01-06 13:54:43,469] INFO binding to port 0.0.0.0/0.0.0.0:2181 (org.apache.zookeeper.server.NIOServerCnxnFactory)
+
+To start the kafka, go to kafka directory, and run: kafka-server-start.bat config/server.properties
+
+To verify that it has started fine, check this log:
+[2021-01-06 13:59:21,740] INFO [KafkaServer id=0] started (kafka.server.KafkaServer)
+
 
 
