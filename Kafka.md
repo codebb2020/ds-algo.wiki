@@ -26,7 +26,9 @@ To verify that it has started fine, check this log:
 **From CLI**
 
 kafka-topics --zookeeper 127.0.0.1:2181 --list
+
 kafka-topics --zookeeper 127.0.0.1:2181 --topic <topic_name> --create --partitions <number> --replication-factor <number_of_brokers>
+
 kafka-topics --zookeeper 127.0.0.1:2181 --topic <topic_name> --describe
 
 
